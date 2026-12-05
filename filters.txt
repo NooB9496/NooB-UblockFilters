@@ -367,3 +367,4 @@ www.empikfoto.pl##.footer-mobile-app-text
 www.empikfoto.pl##.second-box
 www.empikfoto.pl##.wrapper
 www.euro.com.pl##[alt="Aplikacja mobilna- 2026 - uszy lewe i prawe"]
+www.euro.com.pl##.banner__photo
