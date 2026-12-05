@@ -368,3 +368,6 @@ www.empikfoto.pl##.second-box
 www.empikfoto.pl##.wrapper
 www.euro.com.pl##[alt="Aplikacja mobilna- 2026 - uszy lewe i prawe"]
 www.euro.com.pl##.banner__photo
+allegro.pl##[data-analytics-groups="%5B%22Main%20Page%20Partial%22%2C%22Header%22%2C%22allegro.bar.mobileAppBanner%22%5D"]
+allegro.pl##[data-analytics-groups="%5B%22allegro.header%22%2C%22allegro.bar.mobileAppBanner%22%5D"]
+allegro.pl##[data-analytics-groups="%5B%22allegro.myAllegro%22%2C%22allegro.header.pl%22%2C%22allegro.bar.mobileAppBanner%22%5D"]
