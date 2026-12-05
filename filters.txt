@@ -1,5 +1,5 @@
 ! Title: NooB9496 Personal filters for uBlock & AdGuard
-! Last modified: 21.11.2026
+! Last modified: 05.12.2026
 ! Description: Personal filters optimized for uBlock, works also with AdGuard
 ! Homepage: https://github.com/NooB9496/NooB-UblockFilters
 ! License: https://github.com/NooB9496/NooB-UblockFilters/blob/main/LICENSE
@@ -358,3 +358,12 @@ sungroup.pl##div.parallax.is-video > video
 
 www.mediaexpert.pl###expert-help-bubble-content
 www.mediaexpert.pl###help-bubble-content
+www.mediaexpert.pl###section-newsletter.newsletter
+www.empikfoto.pl##.box-img
+www.empikfoto.pl##.description
+www.empikfoto.pl##.footer-image-wrapper
+www.empikfoto.pl##.footer-left
+www.empikfoto.pl##.footer-mobile-app-text
+www.empikfoto.pl##.second-box
+www.empikfoto.pl##.wrapper
+www.euro.com.pl##[alt="Aplikacja mobilna- 2026 - uszy lewe i prawe"]
